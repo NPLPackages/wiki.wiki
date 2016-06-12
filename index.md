@@ -1,6 +1,4 @@
 - [首页](/wiki/home)
-- 推荐课程
-  - [NPL编程课程](/NPLRuntime)
-  - [3D动画制作课程](/Paracraft)
-- 下载
-  - [下载Paracraft客户端](http://www.paracraft.cn)
+- [NPL编程课程](/NPLRuntime)
+- [3D动画制作课程](/Paracraft)
+- [下载Paracraft客户端](http://www.paracraft.cn)
