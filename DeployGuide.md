@@ -2,6 +2,11 @@
 
 `nginX + NPL Web Server + NPL Table Database`
 
+## Extensible
+- Use `nginX` as load balancer to route request to one or more NPL web server process
+- Separate `NPL Table Database` per table into multiple computer or process. 
+- Ansible & Hudson CI: write ansible playbook for easy deployment and monitoring. 
+
 ## Security Guideline 
 - nginX for `https` request
 
